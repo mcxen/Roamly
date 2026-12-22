@@ -1,5 +1,6 @@
 node_modules
 **/node_modules
+npm-debug.log
 .env
 server/data
 web/dist
@@ -7,3 +8,9 @@ web/dist
 .hermes/
 __pycache__/
 *.pyc
+.claude/
+ios/build/
+ios/build-derived/
+npm/roamly/.release/
+**/xcuserdata/
+*.xcuserstate
